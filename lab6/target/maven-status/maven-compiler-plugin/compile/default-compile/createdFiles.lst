@@ -1,0 +1,7 @@
+com\example\entity\User.class
+com\example\entity\Report.class
+com\example\servlet\Bai4Servlet.class
+com\example\entity\Favorite.class
+com\example\servlet\Bai2Servlet.class
+com\example\entity\Video.class
+com\example\servlet\Bai3Servlet.class
